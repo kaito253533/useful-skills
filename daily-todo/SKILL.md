@@ -9,7 +9,7 @@ description: 自動記錄各案子/題目的待辦與完成事項（含時間與
 
 ## 資料檔位置
 
-- 預設：`todo-data/todo.md`（與本 skill 資料夾 `daily-todo/` 同層，即 `useful-skills/todo-data/todo.md`）。
+- 預設：本 skill 資料夾內的 `todo-data/todo.md`（即 `daily-todo/todo-data/todo.md`，跟著 skill 安裝位置走，例如 `~/.claude/skills/daily-todo/todo-data/todo.md`）。
 - 若使用者指定其他路徑，以使用者指定為準。
 - 檔案不存在時，用 `todo.template.md` 的內容建立。
 - 讀寫都直接在檔案所在的位置進行（有連接的電腦資料夾就用該環境的 shell 直接改檔），不要整檔重打；用小範圍修改，避免覆蓋使用者手動改過的內容。

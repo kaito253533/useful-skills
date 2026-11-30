@@ -14,9 +14,9 @@
 useful-skills/
 ├── daily-todo/
 │   ├── SKILL.md            # skill 本體
-│   └── todo.template.md    # 待辦資料檔範本
-├── todo-data/              # 你自己的待辦資料（已加入 .gitignore，不會上傳）
-│   └── todo.md
+│   ├── todo.template.md    # 待辦資料檔範本
+│   └── todo-data/          # 你自己的待辦資料（第一次使用時自動建立，已加入 .gitignore，不會上傳）
+│       └── todo.md
 └── .gitignore
 ```
 
@@ -47,9 +47,9 @@ useful-skills/
 
 ### 資料檔
 
-- 預設位置：`todo-data/todo.md`，格式為 Markdown，可直接用編輯器查看或修改。
+- 預設位置：skill 資料夾內的 `todo-data/todo.md`（例如 `~/.claude/skills/daily-todo/todo-data/todo.md`），格式為 Markdown，可直接用編輯器查看或修改。
 - 所有時間使用台北時區（`Asia/Taipei`）。
-- `todo-data/` 已列入 `.gitignore`，你的個人待辦不會被上傳。若你的環境路徑不同，可在對話中告訴 Claude 改用其他路徑。
+- `daily-todo/todo-data/` 已列入 `.gitignore`，你的個人待辦不會被上傳。更新 skill 時只覆蓋 `SKILL.md` 與 `todo.template.md`，不要整個資料夾刪掉重裝，以免資料檔一起被刪。若你的環境路徑不同，可在對話中告訴 Claude 改用其他路徑。
 
 ### 資料格式
 
